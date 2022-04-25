@@ -17,7 +17,7 @@ Vitor Gabriel
 O requisitor pode criar um pedido em busca de algum item (como um carregador, um lápis, cabo etc) e deve informar um valor que está disposta a pagar pelo objeto. O usuário que aceitar o pedido recebe a localização do requisitor, e então, uma janela de bate-papo é aberta para a comunicação de ambas pontas.
 
 
-* [Requisitos Funcionais e Não-Funcionais]()
+* [Requisitos Funcionais e Não-Funcionais](https://github.com/cefetmg-2022-psi-g2/wiki/wiki/Requisitos-funcionais-e-n%C3%A3o-funcionais)
 * [[Usuários e Sistemas Externos]]
 * [[Interfaces de Usuário]]
 * [[Benefícios e Limites da Solução Tecnológica]]
