@@ -18,6 +18,6 @@ O requisitor pode criar um pedido em busca de algum item (como um carregador, um
 
 
 * [Requisitos Funcionais e Não-Funcionais](https://github.com/cefetmg-2022-psi-g2/wiki/wiki/Requisitos-funcionais-e-n%C3%A3o-funcionais)
-* [[Usuários e Sistemas Externos]]
+* [Usuários e Sistemas Externos](https://github.com/cefetmg-2022-psi-g2/wiki/wiki/Usu%C3%A1rios-e-Sistemas-Externos)
 * [[Interfaces de Usuário]]
 * [[Benefícios e Limites da Solução Tecnológica]]
