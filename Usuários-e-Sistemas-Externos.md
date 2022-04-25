@@ -1,3 +1,4 @@
 |#| Ator |  Descrição 
 |:-:|:-| :-|
-| 1 | Alunos e funcionários do CEFET-MG | Pessoas que podem emprestar e fazer solicitações de empréstimo.   
+| 1 | Fornecedor |  Pessoas que realizam o empréstimo de itens.
+| 2 | Solicitante |  Pessoas que realizam a solicitação de empréstimo.
