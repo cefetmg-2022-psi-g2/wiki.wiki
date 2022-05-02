@@ -6,7 +6,7 @@
 
 **Integrantes:**
 Leônidas José
-Luis Felipe Brescia
+Luís Felipe Brescia
 Luiz Fernando Almeida
 Marcos Paulo
 Vitor Gabriel
@@ -18,3 +18,10 @@ Vitor Gabriel
 * [Usuários e Sistemas Externos](https://github.com/cefetmg-2022-psi-g2/wiki/wiki/Usu%C3%A1rios-e-Sistemas-Externos)
 * [[Interfaces de Usuário]]
 * [Benefícios e Limites da Solução Tecnológica](https://github.com/cefetmg-2022-psi-g2/wiki/wiki/Benef%C3%ADcios-e-Limites-da-Solu%C3%A7%C3%A3o-Tecnol%C3%B3gica)
+
+
+## Especificação do Domínio e dos Requisitos da Solução Tecnológica
+
+* [[Detalhamento dos Protótipos e Requisitos de Interface]]
+* [[Detalhamento dos Requisitos Funcionais]]
+* [[Detalhamento dos Requisitos Não-Funcionais]]
