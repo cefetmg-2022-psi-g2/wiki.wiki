@@ -4,9 +4,12 @@
 |:-:|:-|:-|
 | 1 | RF01 - Cadastro e login  |  O sistema deve permitir que o usuário faça o login ou cadastre-se.  |
 | 2 | RF02 - Localização  |  O sistema deve permitir que o usuário possa compartilhar sua localização.  |
-| 3 | RF03 - Pedido  |  O sistema deve permitir que o usuário faça um pedido por empréstimo, incluindo uma aba de tempo que o pedido deve estar disponível, uma localização específica (Uma seleção de prédios) , a categoria do item,  qual o item de fato e um preço.  |
-| 4 | RF04 - Atender um pedido  |  O sistema deve permitir que o usuário atenda um pedido.  |
-| 5 | RF05 - Chat  |  O sistema deve redirecionar o usuário para um serviço de chat externo.  |
+| 3 | RF03 - Tela Inicial  |  Tela carregada após o login, ela deve conter botões mostrando todas as funcionalidades do aplicativo, além de uma listagem de itens dando preferência aos pedidos de amigos. |
+| 4 | RF04 - Pedido  |  O sistema deve permitir que o usuário faça um pedido por empréstimo, incluindo uma aba de tempo que o pedido deve estar disponível, uma localização específica (Uma seleção de prédios) , a categoria do item,  qual o item de fato e um preço.  |
+| 5 | RF05 - Atender um pedido  |  O sistema deve permitir que o usuário atenda um pedido.  |
+| 6 | RF06 - Chat  |  O sistema deve redirecionar o usuário para um serviço de chat externo.  |
+| 7 | RF07 - Amigos  |  O sistema deve permitir que o usuário adicione outros usuários como amigos.  |
+| 8 | RF08 - Perfil  |  O sistema deve permitir que o usuário edite seu próprio perfil.  |
 
 # Requisitos Não-Funcionais
 
