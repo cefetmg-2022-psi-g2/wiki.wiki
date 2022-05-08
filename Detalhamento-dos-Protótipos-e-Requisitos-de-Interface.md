@@ -12,7 +12,7 @@
 |:-:|:-|:-|:-|:-|:-|
 | 1 | Usuário | Usuário do solicitante | Caracteres alfanuméricos | Texto | Campo de preenchimento obrigatório, máximo 20 caracteres, deve ser igual ao informado no cadastro. |
 | 2 | Senha | Senha do solicitante | Caracteres alfanuméricos | Texto | Campo de preenchimento obrigatório, deve conter no mínimo 8 caracteres, sendo igual a informada no cadastro |
-| ... |  |  |  |  |  |
+
 
 ### Comandos
 
