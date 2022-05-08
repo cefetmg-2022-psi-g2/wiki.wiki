@@ -10,6 +10,7 @@
 | 6 | RF06 - Chat  |  O sistema deve redirecionar o usuário para um serviço de chat externo.  |
 | 7 | RF07 - Amigos  |  O sistema deve permitir que o usuário adicione outros usuários como amigos.  |
 | 8 | RF08 - Perfil  |  O sistema deve permitir que o usuário edite seu próprio perfil.  |
+| 9 | RF09 - Configurações Iniciais e explicação |  O sistema deve informar o usuário que acessa o aplicativo pela primeira vez como utilizá-lo, além de requisitar configurações iniciais.  |
 
 # Requisitos Não-Funcionais
 
