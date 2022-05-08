@@ -46,7 +46,7 @@
 | 1 | Criar conta | Verifica os dados e cria a conta do usuário. | Os dados devem ser válidos |
 | 2 | Já tenho cadastro | Leva o usuário para a página de login. | Nenhuma |
 
-## Interface de usuário - Especificações de Pedido
+## Interface de usuário - Tele Inicial
 
 ### Leiaute Sugerido
 
@@ -56,19 +56,31 @@
 
 |#| Nome | Descrição | Valores válidos | Tipo | Restrições |
 |:-:|:-|:-|:-|:-|:-|
-| 1 |  |  |  |  |  |
-| 2 |  |  |  |  |  |
-| ... |  |  |  |  |  |
+| 1 | Pesquisa | Campo de pesquisa de pedidos | Valores alfanuméricos | Texto | Nenhuma |
+
 
 ### Comandos
 
 |#| Nome | Ação | Restrições |
 |:-:|:-|:-|:-|
-| 1 |  |  |  |
-| 2 |  |  |  |
-| ... |  |  |  |
+| 1 | Card  | Leva o usuário a página de especificações do pedido | Nenhuma |
+| 2 | Realizar um pedido | Leva o usuário para pagina de realizar pedido | O usuário deve estar logado |
 
-## Interface de usuário - Criar Pedido
+
+## Interface de usuário - Especificações do Pedido
+
+### Leiaute Sugerido
+
+> placeholder
+
+### Comandos
+
+|#| Nome | Ação | Restrições |
+|:-:|:-|:-|:-|
+| 1 | Atender Pedido | Faz o usuário atender o pedido | O usuário deve estar logado |
+
+
+## Interface de usuário - Criar um Pedido
 
 ### Leiaute Sugerido
 
@@ -78,17 +90,17 @@
 
 |#| Nome | Descrição | Valores válidos | Tipo | Restrições |
 |:-:|:-|:-|:-|:-|:-|
-| 1 |  |  |  |  |  |
-| 2 |  |  |  |  |  |
-| ... |  |  |  |  |  |
+| 1 | Categoria | Categoria do pedido | Valores discretos | Valores discretos | Campo obrigatório |
+| 2 | Nome | Nome do produto pedido | Valores alfanuméricos | Texto | Campo obrigatório, não deve ultrapassar os 50 caracteres. |
+| 3 | Preço | Valor que o solicitante se compromete a pagar pelo pedido | Valores monetários | Números | Caso preenchido, deve ser maior que zero. |
+| 4 | Localização | Localização do solicitante | Valores alfanuméricos | Texto | Campo obrigatório |
 
 ### Comandos
 
 |#| Nome | Ação | Restrições |
 |:-:|:-|:-|:-|
-| 1 |  |  |  |
-| 2 |  |  |  |
-| ... |  |  |  |
+| 1 | Realizar o Pedido  | Leva o usuário a tela de especificações do pedido realizado. | O pedido deve ser aceito |
+| 2 | Cancelar | Abortar a realização do pedido, sem salvar informações. | Sem restrições. |
 
 ## Interface de usuário - Perfil
 
@@ -100,17 +112,18 @@
 
 |#| Nome | Descrição | Valores válidos | Tipo | Restrições |
 |:-:|:-|:-|:-|:-|:-|
-| 1 |  |  |  |  |  |
-| 2 |  |  |  |  |  |
-| ... |  |  |  |  |  |
+| 1 | Nome do Usuário | Nome do usuário | Caracteres alfabeticos | Texto | Campo de preenchimento obrigatório. |
+| 2 | Email | Email do Usuário | Caracteres alfanuméricos | Email | Campo de preenchimento obrigatório, deve conter todas as regras gerais para a validação de um email. |
+| 4 | Data de nascimento | Data de Nascimento do Usuário | Data | Data | Campo de preenchimento obrigatório, deve ser dada em números. |
+| 5 | Sexo | Sexo do usuário | Valores discretos | Valores discretos | Campo de preenchimento opicional, deve conter o sexo do usuário. |
+| 6 | Foto do Perfil | Foto de Perfil do Usuário | Imagem | Imagem | Campo de preenchimento opcional, a imagem não deve ter mais de 10MB. |
 
 ### Comandos
 
 |#| Nome | Ação | Restrições |
 |:-:|:-|:-|:-|
-| 1 |  |  |  |
-| 2 |  |  |  |
-| ... |  |  |  |
+| 1 | Salvar mudanças  | O usuário pode escolher salvar as mudanças em seu perfil. | Os campos obrigatórios devem ser preenchidos. |
+| 2 | Cancelar | O usuário deve poder cancelar o procedimento sem salvar as mudanças, | Nenhuma |
 
 ## Interface de usuário - Amigos
 
@@ -122,14 +135,53 @@
 
 |#| Nome | Descrição | Valores válidos | Tipo | Restrições |
 |:-:|:-|:-|:-|:-|:-|
-| 1 |  |  |  |  |  |
-| 2 |  |  |  |  |  |
-| ... |  |  |  |  |  |
+| 1 | Campo de pesquisa | Campo para pesquisar amigos pelo nome de usuário. | Caracteres alfanuméricos  | Texto | Campo de preenchimento opcional. |
+
 
 ### Comandos
 
 |#| Nome | Ação | Restrições |
 |:-:|:-|:-|:-|
-| 1 |  |  |  |
-| 2 |  |  |  |
-| ... |  |  |  |
+| 1 | Adicionar amigo | O usuário pode escolher adicionar um amigo por seu nome de usuário. | É necessário preencher o campo de pesquisa. |
+| 2 | Excluir amigo | O usuário pode cancelar sua relação de amizade com outro usuário. | Os usuários devem ser amigos. |
+
+## Interface de usuário - Configurações Iniciais
+
+### Leiaute Sugerido
+
+> placeholder
+
+### Campos
+
+|#| Nome | Descrição | Valores válidos | Tipo | Restrições |
+|:-:|:-|:-|:-|:-|:-|
+| 1 | Nome | Nome real do Usuário | Caracteres alfabéticos  | Texto | Campo de preenchimento obrigatório. |
+| 2 | Foto de perfil | Foto de Perfil do Usuário. | Imagem  | Imagem | Campo de preenchimento opcional, a imagem não deve ter mais de 10MB. |
+
+
+### Comandos
+
+|#| Nome | Ação | Restrições |
+|:-:|:-|:-|:-|
+| 1 | Pular | O usuário pode pular campos de preenchimentos opcionais. | Apenas os campos de preenchimento opcionais podem ser pulados. |
+
+## Interface de usuário - Avaliação de Experiência
+
+### Leiaute Sugerido
+
+> placeholder
+
+### Campos
+
+|#| Nome | Descrição | Valores válidos | Tipo | Restrições |
+|:-:|:-|:-|:-|:-|:-|
+| 1 | Avaliação | Nota que o usuário dá para sua experiência. | Valores numéricos  | Numérico | Valores de 1 a 5 |
+| 2 | Descrição | Caso a nota seja baixa, o usuário deve explicar o motivo | Caracteres alfanuméricos.  | Texto |Campo de preenchimento obrigatório |
+
+
+### Comandos
+
+|#| Nome | Ação | Restrições |
+|:-:|:-|:-|:-|
+| 1 | Enviar avaliação. | O usuário pode escolher salvar sua alteração. | A avaliação deve possuir um valor válido. |
+| 2 | Ignorar | O usuário deve poder ignorar a avaliação. | Sem restrições. |
