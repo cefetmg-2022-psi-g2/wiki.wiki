@@ -11,6 +11,7 @@
 | 7 | RF07 - Amigos  |  O sistema deve permitir que o usuário adicione outros usuários como amigos.  |
 | 8 | RF08 - Perfil  |  O sistema deve permitir que o usuário edite seu próprio perfil.  |
 | 9 | RF09 - Configurações Iniciais e explicação |  O sistema deve informar o usuário que acessa o aplicativo pela primeira vez como utilizá-lo, além de requisitar configurações iniciais.  |
+| 10 | RF010 - Sistema de reputação |  Ao finalizar um empréstimo, o sistema deve permitir que os usuários avaliem uns aos outros com uma avaliação positiva ou negativa. Caso seja uma negativa, o usuário deve informar um motivo.  |
 
 # Requisitos Não-Funcionais
 
