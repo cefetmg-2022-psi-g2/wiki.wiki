@@ -61,7 +61,7 @@
 |#| Nome | Ação | Restrições |
 |:-:|:-|:-|:-|
 | 1 | Criar conta | Verifica os dados e cria a conta do usuário. | Os dados devem ser válidos |
-| 2 | Já tenho cadastro | Leva o usuário para a página de login. | Nenhuma |
+| 2 | Voltar | Leva o usuário para a página anterior | Nenhuma |
 
 ## Interface de usuário - Tela Inicial
 
@@ -82,6 +82,7 @@
 |:-:|:-|:-|:-|
 | 1 | Card  | Leva o usuário a página de especificações do pedido | Nenhuma |
 | 2 | Realizar um pedido | Leva o usuário para pagina de realizar pedido | O usuário deve estar logado |
+| 3 | Perfil | Leva o usuário para a página do perfil | O usuário deve estar logado |
 
 
 ## Interface de usuário - Especificações do Pedido
@@ -95,7 +96,7 @@
 |#| Nome | Ação | Restrições |
 |:-:|:-|:-|:-|
 | 1 | Atender Pedido | Faz o usuário atender o pedido | O usuário deve estar logado |
-
+| 2 | Voltar | Leva o usuário para a página anterior | Nenhuma |
 
 ## Interface de usuário - Criar um Pedido
 
@@ -107,17 +108,19 @@
 
 |#| Nome | Descrição | Valores válidos | Tipo | Restrições |
 |:-:|:-|:-|:-|:-|:-|
-| 1 | Categoria | Categoria do pedido | Valores discretos | Valores discretos | Campo obrigatório |
-| 2 | Nome | Nome do produto pedido | Valores alfanuméricos | Texto | Campo obrigatório, não deve ultrapassar os 50 caracteres. |
-| 3 | Preço | Valor que o solicitante se compromete a pagar pelo pedido | Valores monetários | Números | Caso preenchido, deve ser maior que zero. |
-| 4 | Localização | Localização do solicitante | Valores alfanuméricos | Texto | Campo obrigatório |
+| 1 | Item | Nome do produto pedido | Valores alfanuméricos | Texto | Campo obrigatório, não deve ultrapassar os 50 caracteres. |
+| 2 | Campus | Campus do solicitante | Valores alfanuméricos | Texto | Campo obrigatório |
+| 3 | Prédio | Em qual prédio o usuário está | Valores discretos | Valores discretos | Campo obrigatório |
+| 4 | Complemento | Em qual localização o usuário está | Valores alfanuméricos | Texto | Campo obrigatório |
+| 5 | Categoria | Categoria do pedido | Valores discretos | Valores discretos | Campo obrigatório |
+| 6 | Observações | Observações sobre o pedido | Valores alfanuméricos | Texto | Nenhuma. |
 
 ### Comandos
 
 |#| Nome | Ação | Restrições |
 |:-:|:-|:-|:-|
 | 1 | Realizar o Pedido  | Leva o usuário a tela de especificações do pedido realizado. | O pedido deve ser aceito |
-| 2 | Cancelar | Abortar a realização do pedido, sem salvar informações. | Sem restrições. |
+| 2 | Voltar | Volta para a tela inicial, sem salvar informações do pedido. | Sem restrições. |
 
 ## Interface de usuário - Edição do Perfil
 
