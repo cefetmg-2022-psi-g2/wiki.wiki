@@ -46,11 +46,11 @@
 | 1 | Criar conta | Verifica os dados e cria a conta do usuário. | Os dados devem ser válidos |
 | 2 | Já tenho cadastro | Leva o usuário para a página de login. | Nenhuma |
 
-## Interface de usuário - Tele Inicial
+## Interface de usuário - Tela Inicial
 
 ### Leiaute Sugerido
 
-> placeholder
+> ../interfaces/telaInicial.png
 
 ### Campos
 
