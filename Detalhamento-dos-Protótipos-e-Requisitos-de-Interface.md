@@ -1,5 +1,21 @@
 # Detalhamento dos Protótipos e Requisitos de Interface
 
+## Interface de usuário - Primeira tela
+### Leiaute Sugerido
+
+> ![Primeira Tela](https://github.com/cefetmg-2022-psi-g2/wiki/blob/main/interfaces/primeiraTela.png)
+
+
+### Comandos
+
+|#| Nome | Ação | Restrições |
+|:-:|:-|:-|:-|
+| 1 | Entrar | Leva o usuário para a tela de login. | Nenhuma.|
+| 2 | Cadastrar-se | Leva o usuário para a tela de cadastro. | Nenhuma. |
+
+
+
+
 ## Interface de usuário - Tela de Login 
 
 ### Leiaute Sugerido
@@ -20,7 +36,7 @@
 |:-:|:-|:-|:-|
 | 1 | Entrar | Verifica os dados e entra no site. | O usuário deve fornecer informações válidas e existentes dentro do site |
 | 2 | Esqueci minha senha | Envia um e-mail para recuperação de senha. | O usuário deve fornecer um e-mail válido. |
-| 3 | Não tenho cadastro | Leva o usuário para a página de cadastro | Nenhuma. |
+| 3 | Voltar | Volta para a página anterior. | Nenhuma. |
 
 ## Interface de usuário - Tela de Cadastro
 
@@ -33,11 +49,12 @@
 |#| Nome | Descrição | Valores válidos | Tipo | Restrições |
 |:-:|:-|:-|:-|:-|:-|
 | 1 | Usuário | Usuário do solicitante | Caracteres alfanuméricos | Texto | Campo de preenchimento obrigatório, máximo 20 caracteres. Não pode incluir: espaços, pontos, e caracteres especiais. Deve ser único para cada usuário |
-| 2 | Senha | Senha do solicitante | Caracteres alfanuméricos | Texto | Campo de preenchimento obrigatório, deve conter no mínimo 8 caracteres, sendo obrigatório o uso de pelo menos 1 número e 1 caractere especial. |
-| 3 | Email | Email do Solicitante | Caracteres alfanuméricos | Email | Campo de preenchimento obrigatório, deve conter todas as regras gerais para a validação de um email. |
-| 4 | Data de nascimento | Data de Nascimento do Solicitante | Data | Data | Campo de preenchimento obrigatório, deve ser dada em números. |
-| 5 | Número de telefone | Número de telefone do solicitante | Números | Telefone | Campo de preenchimento obrigatório, deve conter todas regras gerais para validação de um número de telefone. |
-| 6 | Sexo | Sexo do solicitante | Valores discretos | Valores discretos | Campo de preenchimento opicional, deve conter o sexo do usuário. |
+| 2 | Email | Email do Solicitante | Caracteres alfanuméricos | Email | Campo de preenchimento obrigatório, deve conter todas as regras gerais para a validação de um email. |
+| 3 | Data de nascimento | Data de Nascimento do Solicitante | Data | Data | Campo de preenchimento obrigatório, deve ser dada em números. |
+| 4 | Número de telefone | Número de telefone do solicitante | Números | Telefone | Campo de preenchimento obrigatório, deve conter todas regras gerais para validação de um número de telefone. |
+| 5 | Sexo | Sexo do solicitante | Valores discretos | Valores discretos | Campo de preenchimento opicional, deve conter o sexo do usuário.|
+| 6 | Senha | Senha do solicitante | Caracteres alfanuméricos | Texto | Campo de preenchimento obrigatório, deve conter no mínimo 8 caracteres, sendo obrigatório o uso de pelo menos 1 número e 1 caractere especial. |
+| 7 | Confirmar Senha | Confirma a senha inserida | Caracteres alfanuméricos | Texto | Campo de preenchimento obrigatório, deve conter no mínimo 8 caracteres, sendo obrigatório o uso de pelo menos 1 número e 1 caractere especial. |
 
 ### Comandos
 
