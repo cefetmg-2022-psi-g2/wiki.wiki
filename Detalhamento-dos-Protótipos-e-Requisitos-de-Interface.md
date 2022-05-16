@@ -71,7 +71,7 @@
 
 ### Leiaute Sugerido
 
-> placeholder
+> ![Especificação do pedido](https://github.com/cefetmg-2022-psi-g2/wiki/blob/main/interfaces/especificacao.png)
 
 ### Comandos
 
@@ -84,7 +84,7 @@
 
 ### Leiaute Sugerido
 
-> placeholder
+> ![Fazendo um pedido](https://github.com/cefetmg-2022-psi-g2/wiki/blob/main/interfaces/fazerPedido.png)
 
 ### Campos
 
@@ -102,11 +102,11 @@
 | 1 | Realizar o Pedido  | Leva o usuário a tela de especificações do pedido realizado. | O pedido deve ser aceito |
 | 2 | Cancelar | Abortar a realização do pedido, sem salvar informações. | Sem restrições. |
 
-## Interface de usuário - Perfil
+## Interface de usuário - Edição do Perfil
 
 ### Leiaute Sugerido
 
-> placeholder
+> ![Editar o perfil](https://github.com/cefetmg-2022-psi-g2/wiki/blob/main/interfaces/editarDados.png)
 
 ### Campos
 
@@ -129,7 +129,7 @@
 
 ### Leiaute Sugerido
 
-> placeholder
+> ![Lista de amigos](https://github.com/cefetmg-2022-psi-g2/wiki/blob/main/interfaces/Amigos.png)
 
 ### Campos
 
@@ -149,7 +149,7 @@
 
 ### Leiaute Sugerido
 
-> placeholder
+> ![Lista de amigos](https://github.com/cefetmg-2022-psi-g2/wiki/blob/main/interfaces/Amigos.png)
 
 ### Campos
 
