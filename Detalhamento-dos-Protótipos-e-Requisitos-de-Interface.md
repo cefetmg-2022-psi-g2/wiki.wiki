@@ -50,7 +50,7 @@
 
 ### Leiaute Sugerido
 
-> ../interfaces/telaInicial.png
+> (../interfaces/telaInicial.png)
 
 ### Campos
 
