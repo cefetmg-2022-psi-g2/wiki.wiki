@@ -136,7 +136,6 @@
 | 2 | Email | Email do Usuário | Caracteres alfanuméricos | Email | Campo de preenchimento obrigatório, deve conter todas as regras gerais para a validação de um email. |
 | 4 | Data de nascimento | Data de Nascimento do Usuário | Data | Data | Campo de preenchimento obrigatório, deve ser dada em números. |
 | 5 | Sexo | Sexo do usuário | Valores discretos | Valores discretos | Campo de preenchimento opicional, deve conter o sexo do usuário. |
-| 6 | Foto do Perfil | Foto de Perfil do Usuário | Imagem | Imagem | Campo de preenchimento opcional, a imagem não deve ter mais de 10MB. |
 
 ### Comandos
 
@@ -204,4 +203,4 @@
 |#| Nome | Ação | Restrições |
 |:-:|:-|:-|:-|
 | 1 | Enviar avaliação. | O usuário pode escolher salvar sua alteração. | A avaliação deve possuir um valor válido. |
-| 2 | Ignorar | O usuário deve poder ignorar a avaliação. | Sem restrições. |
+| 2 | Pular | O usuário deve poder ignorar a avaliação. | Sem restrições. |
