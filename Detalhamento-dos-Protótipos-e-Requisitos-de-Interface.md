@@ -164,31 +164,26 @@
 | 1 | Adicionar amigo | O usuário pode escolher adicionar um amigo por seu nome de usuário. | É necessário preencher o campo de pesquisa. |
 | 2 | Excluir amigo | O usuário pode cancelar sua relação de amizade com outro usuário. | Os usuários devem ser amigos. |
 
-## Interface de usuário - Configurações Iniciais
+## Interface de usuário - Perfil
 
 ### Leiaute Sugerido
 
-> ![Lista de amigos](https://github.com/cefetmg-2022-psi-g2/wiki/blob/main/interfaces/Amigos.png)
-
-### Campos
-
-|#| Nome | Descrição | Valores válidos | Tipo | Restrições |
-|:-:|:-|:-|:-|:-|:-|
-| 1 | Nome | Nome real do Usuário | Caracteres alfabéticos  | Texto | Campo de preenchimento obrigatório. |
-| 2 | Foto de perfil | Foto de Perfil do Usuário. | Imagem  | Imagem | Campo de preenchimento opcional, a imagem não deve ter mais de 10MB. |
-
+> ![Lista de amigos](https://github.com/cefetmg-2022-psi-g2/wiki/blob/main/interfaces/perfil.png)
 
 ### Comandos
 
 |#| Nome | Ação | Restrições |
 |:-:|:-|:-|:-|
-| 1 | Pular | O usuário pode pular campos de preenchimentos opcionais. | Apenas os campos de preenchimento opcionais podem ser pulados. |
+| 1 | Editar Dados | Leva o usuário para a página de editar dados | Nenhuma |
+| 2 | Amigos | Leva o usuário para a página de amigos | Nenhuma |
+| 3 | Desativar Conta | Permite o usuário desativar a sua conta | Nenhuma |
+| 4 | Confirmar Desativação de Conta | Pergunta ao usuário se ele realmente deseja excluir a conta, caso ele selecione o comando de Desativar Conta | O usuário deve confirmar a desativação |
 
 ## Interface de usuário - Avaliação de Experiência
 
 ### Leiaute Sugerido
 
-> ![Avaliação Experiência](https://github.com/cefetmg-2022-psi-g2/wiki/blob/main/interfaces/avaliacaoExperiencia.png)
+> ![Avaliação Experiência](https://github.com/cefetmg-2022-psi-g2/wiki/blob/main/interfaces/experiencia.png)
 
 ### Campos
 
@@ -204,3 +199,17 @@
 |:-:|:-|:-|:-|
 | 1 | Enviar avaliação. | O usuário pode escolher salvar sua alteração. | A avaliação deve possuir um valor válido. |
 | 2 | Pular | O usuário deve poder ignorar a avaliação. | Sem restrições. |
+
+## Interface de usuário - Notificações
+
+### Leiaute Sugerido
+
+> ![Avaliação Experiência](https://github.com/cefetmg-2022-psi-g2/wiki/blob/main/interfaces/notificacoes.png)
+
+
+### Comandos
+
+|#| Nome | Ação | Restrições |
+|:-:|:-|:-|:-|
+| 1 | Abrir pedido | Permite o usuário abrir o pedido das notificações. | Nenhuma |
+| 2 | Pedido de amizade | Permite ao usuário aceitar ou negar um pedido de amizade. | Nenhuma |
