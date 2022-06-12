@@ -11,6 +11,7 @@
 | 3 | CSU03 - Pedido de Empréstimo | Este caso de uso corresponde ao processo de solicitar o empréstimo de algum item para o usuário. |
 | 4 | CSU04 - Atender Pedido | Este caso de uso corresponde ao processo de atender um determinado pedido, no qual um usuário se dispõe a emprestar algum item. |
 | 5 | CSU05 - Abrir chat externo | Este caso de uso corresponde ao processo de o aplicativo redirecionar o solicitante e o fornecedor para um chat em um aplicativo externo. |
+| 6 | CSU06 - Adicionar Amigo | Este caso de uso corresponde à função de amigos, e permite adicionar novos usuários para essa lista. |
 
 ## Detalhamento Essencial do Caso de uso CSU01 - Cadastro
 > Precondições: Sem Precondições
