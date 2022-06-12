@@ -24,9 +24,9 @@
 
 > Extensões:
 
-> 2a. Se o dado tiver algum caractere errado, solicitar novamente.
-> 3a. Se houver algum campo com algum erro, marcá-lo e solicitar os dados do campo.
-> 3b. Se houver algum erro durante a validação, solicite os dados novamente.
+> 2a. Se o dado tiver algum caractere errado, solicitar novamente.\n
+> 3a. Se houver algum campo com algum erro, marcá-lo e solicitar os dados do campo.\n
+> 3b. Se houver algum erro durante a validação, solicite os dados novamente.\n
 
 ## Detalhamento Essencial do Caso de uso CSU02 - Login
 > Precondições: O usuário deve possuir uma conta.
