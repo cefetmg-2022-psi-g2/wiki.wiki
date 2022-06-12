@@ -23,9 +23,12 @@
 > 4. O usuário é enviado para a página de login.
 
 > Extensões:
-> 2 a. Se o dado tiver algum caractere errado, solicitar novamente.
-> 3 a. Se houver algum campo com algum erro, marcá-lo e solicitar os dados do campo.
-> 3 b. Se houver algum erro durante a validação, solicite os dados novamente.
+
+> 2a. Se o dado tiver algum caractere errado, solicitar novamente.
+
+> 3a. Se houver algum campo com algum erro, marcá-lo e solicitar os dados do campo.
+
+> 3b. Se houver algum erro durante a validação, solicite os dados novamente.
 
 ## Detalhamento Essencial do Caso de uso CSU02 - Login
 > Precondições: O usuário deve possuir uma conta.
@@ -37,9 +40,12 @@
 > 4. O usuário realiza o login e acessa a tela principal.
 
 > Extensões:
-> 2 a. Se a senha ou o email estiver errado, solicitar novamente.
-> 3 a. Se houver algum campo com algum erro, marcá-lo e solicitar os dados do campo.
-> 3 b. Se houver algum erro durante a validação, voltar para a tela de inserir dados.
+
+> 2a. Se a senha ou o email estiver errado, solicitar novamente.
+
+> 3a. Se houver algum campo com algum erro, marcá-lo e solicitar os dados do campo.
+
+> 3b. Se houver algum erro durante a validação, voltar para a tela de inserir dados.
 
 ## Detalhamento Essencial do Caso de uso CSU03 - Pedido de Empréstimo
 > Precondições: O usuário deve estar logado no sistema.
@@ -55,7 +61,8 @@
 > 8. O Solicitante deve enviar o pedido.
 
 > Extensões:
-> 8 a. Caso os campos de preenchimento obrigatório (nome, prédio, campus,
+
+> 8a. Caso os campos de preenchimento obrigatório (nome, prédio, campus,
 complemento, categoria)
 estejam vazios, devem ser destacados e o pedido não será enviado.
 
@@ -70,9 +77,12 @@ estejam vazios, devem ser destacados e o pedido não será enviado.
 > 5. O sistema confirma o empréstimo e abre a tela para acompanhar o pedido.
 
 > Extensões: 
-> 2 a. Se o fornecedor não encontrar algo que queira atender, pode utilizar o filtro.
-> 4 a. Se o fornecedor não quiser fazer o empréstimo, pode retornar para a página inicial. 
-> 5 a. Se o fornecedor quiser, ele pode, após aceitar, voltar para a tela inicial e fazer novos empréstimos.
+
+> 2a. Se o fornecedor não encontrar algo que queira atender, pode utilizar o filtro.
+
+> 4a. Se o fornecedor não quiser fazer o empréstimo, pode retornar para a página inicial. 
+
+> 5a. Se o fornecedor quiser, ele pode, após aceitar, voltar para a tela inicial e fazer novos empréstimos.
 
 ## Detalhamento Essencial do Caso de uso CSU05 - Abrir Chat Externo
 > Precondições: O usuário deve estar logado e deve existir um pedido em aberto pelo mesmo.
@@ -85,7 +95,8 @@ estejam vazios, devem ser destacados e o pedido não será enviado.
 > 5. O usuário clica no ícone do WhatsApp e abre o app externo.
 
 > Extensões:
-> 5 a. Caso haja algum erro na hora de abrir o aplicativo externo, o sistema informará o usuário.
+
+> 5a. Caso haja algum erro na hora de abrir o aplicativo externo, o sistema informará o usuário.
 
 ## Detalhamento Essencial do Caso de uso CSU06 - Adicionar Amigo
 > Precondições: O usuário deve estar logado no sistema.
@@ -96,5 +107,6 @@ estejam vazios, devem ser destacados e o pedido não será enviado.
 > 3. O usuário clica em um botão para copiar seu link de amizade e mandar para a pessoa que deseja adicionar.
 
 > Extensões: 
-> 2 a. Caso o usuário não esteja logado em uma conta, o aplicativo irá o transferir para a tela de login.
+
+> 2a. Caso o usuário não esteja logado em uma conta, o aplicativo irá o transferir para a tela de login.
 
