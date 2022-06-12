@@ -221,7 +221,7 @@
 
 ### Leiaute Sugerido
 
-> ![Avaliação Experiência](https://github.com/cefetmg-2022-psi-g2/wiki/blob/main/interfaces/pedido.png)
+> ![Tela de Pedido](https://github.com/cefetmg-2022-psi-g2/wiki/blob/main/interfaces/pedido.png)
 
 
 ### Comandos
