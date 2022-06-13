@@ -1,7 +1,7 @@
 # Detalhamento dos Requisitos Funcionais
 
 ## Diagrama de Casos de Uso (Diagrama de Contexto)
-> Inserir imagens (TODO)
+> ![Diagrama Casos de Uso](https://github.com/cefetmg-2022-psi-g2/wiki/blob/main/Diagrama Casos de Uso QG.drawio.png)
 
 ## Descrição em Alto Nível dos Casos de Uso
 #| Código e Nome | Descrição |
