@@ -1,7 +1,7 @@
 # Detalhamento dos Requisitos Funcionais
 
 ## Diagrama de Casos de Uso (Diagrama de Contexto)
-> ![Diagrama Casos de Uso](https://github.com/cefetmg-2022-psi-g2/wiki/blob/main/DiagramaCasosDeUso.png)
+> ![Diagrama Casos de Uso](https://github.com/cefetmg-2022-psi-g2/wiki/blob/main/DiagramaCasosDeUso.jpg)
 
 ## Descrição em Alto Nível dos Casos de Uso
 #| Código e Nome | Descrição |
